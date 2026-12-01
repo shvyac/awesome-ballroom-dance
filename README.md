@@ -152,6 +152,7 @@ Competition wear and specialist dance footwear.
 - [Supadance](https://www.supadance.com/) - Handmade English ballroom & Latin shoes (women's, men's, children's).
 - [Ray Rose](https://www.rayrose.com/) - Ballroom, Latin, theatre, and salsa dance shoes.
 - [Freed of London](https://www.freedoflondon.com/) - Classic dance footwear maker (ballroom ranges among other genres).
+- [Dynadans](https://www.dynadans.com/) - Dance shoes for adults and children, including jazz, ballet, tap, ballroom, character, and dance sneakers (founded in 2018).
 
 ---
 
