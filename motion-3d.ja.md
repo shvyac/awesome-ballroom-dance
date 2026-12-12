@@ -37,7 +37,7 @@
 
 - [Blender（英語）](https://github.com/blender/blender) ![GitHub stars](https://img.shields.io/github/stars/blender/blender?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/blender/blender?style=flat) - FBX / BVH を読み込んで動画を作成。Python スクリプトで床の足型、骨盤・頭の軌跡、背骨の傾き（スウェイ）の矢印、S・Q・& のカウント字幕を追加できる。
 - [three.js（英語）](https://github.com/mrdoob/three.js) ![GitHub stars](https://img.shields.io/github/stars/mrdoob/three.js?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mrdoob/three.js?style=flat) - ブラウザ用 3D ライブラリ。視点回転・スロー再生・フィガーのループ再生ができる教材に。
-- [three-vrm（英語）](https://github.com/pixiv/three-vrm) ![GitHub stars](https://img.shields.io/github/stars/pixiv/three-vrm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pixiv/three-vrm?style=flat) - three.js で VRM アバターを使い、キャラクターでダンスの動きを見せる。
+- [three-vrm（英語）](https://github.com/pixiv/three-vrm) ![GitHub stars](https://img.shields.io/github/stars/pixiv/three-vrm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pixiv/three-vrm?style=flat) - three.js で VRM アバターを使い、キャラクターでダンスの動きを見せる。
 
 ## 音楽からのダンス生成（参考）
 
