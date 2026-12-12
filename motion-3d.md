@@ -37,7 +37,7 @@ Extract skeletal motion (SMPL / BVH / FBX) from video of a teacher's demonstrati
 
 - [Blender](https://github.com/blender/blender) ![GitHub stars](https://img.shields.io/github/stars/blender/blender?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/blender/blender?style=flat) - Import FBX / BVH and render videos; with Python scripting add floor footprints, pelvis / head trajectories, spine-tilt (sway) arrows, and S / Q / & count captions.
 - [three.js](https://github.com/mrdoob/three.js) ![GitHub stars](https://img.shields.io/github/stars/mrdoob/three.js?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mrdoob/three.js?style=flat) - Browser 3D library for interactive lessons (orbit camera, slow motion, loop a figure).
-- [three-vrm](https://github.com/pixiv/three-vrm) ![GitHub stars](https://img.shields.io/github/stars/pixiv/three-vrm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pixiv/three-vrm?style=flat) - Use VRM avatars in three.js to present dance motion with a character model.
+- [three-vrm](https://github.com/pixiv/three-vrm) ![GitHub stars](https://img.shields.io/github/stars/pixiv/three-vrm?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pixiv/three-vrm?style=flat) - Use VRM avatars in three.js to present dance motion with a character model.
 
 ## Music-to-dance generation (reference)
 
