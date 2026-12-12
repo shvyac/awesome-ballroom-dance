@@ -105,7 +105,7 @@
 - [Ballroom-Music.net（英語）](https://ballroom-music.net/) - スタンダード／ラテン楽曲の検索。テンポ並べ替えや決勝練習プレイヤー。
 - [Music4Dance（英語）](https://www.music4dance.net/dances/ballroom-competition-categories) - 競技カテゴリ別（インターナショナル・スタンダード／ラテン、アメリカン・スムース／リズム）の楽曲タグ。
 - [music4dance blog（英語）](https://music4dance.blog/) - DJ向けヒント、プレイリスト、テンポ案内。
-- [UCONN Ballroom Playlists（英語）](https://www.uconnballroom.com/members/ballroom-playlists) - スタイル・テンポ別の練習用プレイリスト。
+- [UCONN Ballroom Playlists（英語）](https://www.uconnballroom.com/competition-resources/ballroom-playlists) - スタイル・テンポ別の練習用プレイリスト。
 - [「The Sound of Ballroom」（Spotify）](https://open.spotify.com/playlist/24FlJf5U7AJ1AnlUY99TZD) - ボールルーム楽曲のコミュニティプレイリスト。
 
 ---
@@ -115,7 +115,8 @@
 ボールルーム練習用の音楽プレーヤー（ヒート時間・テンポ調整）と、テクニック確認のための動画分析ツール。
 
 - [BallroomDJ 4（英語）](https://ballroomdj4.sourceforge.io/) - オープンソースのボールルーム用音楽プレーヤー（zlibライセンス、Windows／Mac／Linux）。種目順の自動プレイリスト、テンポ変更、BPM計測、スマホからの操作。
-- [DanceSport Player（英語）](https://github.com/dancesport-dj/DanceSportPlayer) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/dancesport-dj/DanceSportPlayer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/dancesport-dj/DanceSportPlayer?style=flat) - 競技会やダンスパーティーの音楽卓向けデスクトッププレーヤー（Windows／macOS／Linux）。最大4デッキのプレイリスト、曲ごとの再生時間とフェードアウト、ラウドネス平準化と種目ごとの公式テンポへのピッチ調整、AI音声による種目アナウンス、ジングル用カートウォール、MIDIコントローラー操作、2画面目用のプレゼンター表示、スマホリモコン。
+- [DanceSport Player（英語）](https://github.com/dancesport-dj/DanceSportPlayer) ![GitHub stars](https://img.shields.io/github/stars/dancesport-dj/DanceSportPlayer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/dancesport-dj/DanceSportPlayer?style=flat) - 競技会やダンスパーティーの音楽卓向けデスクトッププレーヤー（Windows／macOS／Linux）。最大4デッキのプレイリスト、曲ごとの再生時間とフェードアウト、ラウドネス平準化と種目ごとの公式テンポへのピッチ調整、AI音声による種目アナウンス、ジングル用カートウォール、MIDIコントローラー操作、2画面目用のプレゼンター表示、スマホリモコン。
+- [GZJam（英語）](https://github.com/GemZombie/GZJam) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/GemZombie/GZJam?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/GemZombie/GZJam?style=flat) - 社交ダンス・パーティー向けの無料DJアプリ（Windows／macOS／Linux、本体コードはMIT）。ボールルーム、スウィング、ブルースなどに対応。2デッキ、ヘッドホンでの試聴（キュー）、キーを保ったテンポ変更、BPM検出、再生履歴、iTunes／ミュージックのライブラリ読み込み。
 - [Ballroom Competition Trainer（英語）](https://apps.apple.com/us/app/ballroom-competition-trainer/id635693176) - 競技会と同じ形式（種目順・曲の長さ・休憩）で練習できるアプリ。[Google Play版](https://play.google.com/store/apps/details?id=dk.krogholmit.bct.full)もあり。
 - [Ballroom Collection（英語）](https://eugweb.github.io/) - Training Music／Training Music Player。ヒートの長さ・休憩・テンポを設定できるiOS用練習プレーヤー。Apple Watchで操作可能。
 - [DanceTime Deluxe（英語）](https://www.wimbledonsound.com/dancetime-deluxe/) - 1小節単位のテンポ調整、カウント、キューポイント付きのiOS用リズム練習アプリ。
@@ -123,6 +124,7 @@
 - [DanzDB（英語）](https://apps.apple.com/us/app/danzdb/id6759789833) - スタンダード／ラテン10種＋ディスコフォックス・サルサなど計15種目、200以上のフィガーをオフラインで引けるiPhone／iPad用リファレンスアプリ（無料、フル版は買い切りの課金）。
 - [stepslow（英語）](https://github.com/dvorapa/stepslow) ![GitHub stars](https://img.shields.io/github/stars/dvorapa/stepslow?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2022%2F07%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/dvorapa/stepslow?style=flat) - ダンサー向けのシンプルなテンポ変更プレーヤー（オープンソース、Android／Flutter）。
 - [Kinovea（英語）](https://www.kinovea.org/) - 無料・オープンソースの動画分析ソフト（[GitHub](https://github.com/Kinovea/Kinovea) ![GitHub stars](https://img.shields.io/github/stars/Kinovea/Kinovea?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Kinovea/Kinovea?style=flat)、GPL-2.0、Windows）。スロー再生、2本の動画の並べ比べ、書き込み、角度計測。
+- [Sports2D（英語）](https://github.com/davidpagnon/Sports2D) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/davidpagnon/Sports2D?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/davidpagnon/Sports2D?style=flat) - 動画やWebカメラの映像から関節・身体各部の角度を2Dで計算するオープンソースのPythonツール（BSD-3-Clause、Windows／macOS／Linux）。姿勢や脚の使い方の確認に。動きがカメラ面とほぼ平行なときに精度が高い。
 - [DanceMirror（英語）](https://dancemirror.app/) - YouTubeのダンス動画を左右反転・スロー再生できる無料Webツール。
 
 ---
@@ -165,6 +167,7 @@
 - [BDC Scoring System（英語）](https://bdc.compe-scoring.com/) - PC／タブレット連携のオンライン採点。旧 bdc-scoring.com は Competition Scoring System（compe-scoring.com）のサブドメインへ移転。
 - [Competition Scoring System（英語）](https://compe-scoring.com/) - ダンス競技向けWeb採点。
 - [FALive（App Store・英語）](https://apps.apple.com/app/falive/id6502871498) - ライブ結果・ヒートリスト・プログラム。[Google Play版](https://play.google.com/store/apps/details?id=com.falive.falive_mobile_ionic)もあり。
+- [DancePapa（英語）](https://www.dancepapa.com/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) - NDCA形式のボールルーム競技会向け観戦・出場者サポートアプリ（iOS／Android）。ヒートリスト、スケジュール、ダンサーのフォロー、ライブ結果と採点表。
 - [danceConvention（App Store・英語）](https://apps.apple.com/app/danceconvention/id1465283443) - 登録、電子採点、QRチェックイン。
 - [WDSF Certified Scrutiny Software（英語）](https://www.worlddancesport.org/WDSF/IT-Infrastructure/Certified-Scrutiny-Software) - WDSF公認の採点ソフト一覧（TopTurnier、TPS.net、DanceWork、Contaste、O2CM、Ballroom Comp Expressなど）。認定要件は[WDSF-Competition-Software-Certification](https://github.com/jaykay-design/WDSF-Competition-Software-Certification) ![GitHub stars](https://img.shields.io/github/stars/jaykay-design/WDSF-Competition-Software-Certification?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/jaykay-design/WDSF-Competition-Software-Certification?style=flat)に記載。
 
@@ -226,9 +229,12 @@
 
 [shvyac](https://github.com/shvyac) が管理しているキュレーションリストの一覧:
 
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
 - [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
 - [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
 - [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
@@ -251,3 +257,4 @@
 - [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)
