@@ -154,6 +154,7 @@
 - [Supadance（英語）](https://www.supadance.com/) - 英国製ハンドメイドのボールルーム／ラテンシューズ（レディース・メンズ・ジュニア）。
 - [Ray Rose（英語）](https://www.rayrose.com/) - ボールルーム、ラテン、シアター、サルサ向けダンスシューズ。
 - [Freed of London（英語）](https://www.freedoflondon.com/) - 定番のダンスシューズメーカー（ボールルームほか）。
+- [Dynadans（英語）](https://www.dynadans.com/) - ジャズ、バレエ、タップ、ボールルーム、キャラクターダンス用シューズやダンススニーカーなど、大人と子供向けのダンスシューズ（2018年設立）。
 
 ---
 
